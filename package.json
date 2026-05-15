@@ -13,15 +13,15 @@
     "@next/bundle-analyzer": "^8.1.0",
     "@zeit/next-sass": "^1.0.1",
     "dotenv": "^8.0.0",
-    "express": "^4.17.1",
+    "express": "^4.22.2",
     "fuse.js": "^3.4.5",
     "hammerjs": "^2.0.8",
     "isomorphic-fetch": "^2.2.1",
     "jikants": "^1.2.8",
-    "lodash": "^4.17.21",
-    "mongoose": "^5.7.5",
+    "lodash": "^4.18.1",
+    "mongoose": "^6.13.9",
     "muuri": "^0.7.1",
-    "next": "^11.1.0",
+    "next": "^16.2.6",
     "next-ga": "^2.3.4",
     "next-images": "^1.1.1",
     "next-offline": "^4.0.2",
@@ -30,7 +30,7 @@
     "react-copy-to-clipboard": "^5.0.1",
     "react-dom": "^16.8.6",
     "react-github-corner": "^2.3.0",
-    "shortid": "^2.2.14"
+    "shortid": "^2.2.17"
   },
   "devDependencies": {
     "@types/dotenv": "^6.1.1",
